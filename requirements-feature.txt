@@ -1,0 +1,12 @@
+# Python 3.12. Install the matching CPU or CUDA PyTorch build first.
+torch==2.7.1
+numpy==2.0.1
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.6.1
+rdkit==2026.3.3
+gensim==4.4.0
+transformers==4.49.0
+huggingface-hub==0.29.3
+tokenizers==0.21.1
+tqdm==4.67.1

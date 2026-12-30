@@ -1,0 +1,7 @@
+numpy==2.0.1
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.6.1
+torch==2.7.1
+torch-geometric==2.6.1
+rdkit==2025.3.3
